@@ -5,7 +5,7 @@ import re
 import joblib
 import os
 
-from transformers import pipeline
+from transformers.pipelines import pipeline
 
 
 # -----------------------------------
