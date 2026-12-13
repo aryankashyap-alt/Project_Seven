@@ -1,5 +1,11 @@
 # Disaster Tweet Classification
 
+## 🚀 Live Demo
+
+Try the deployed application here:
+
+[Open Disaster Tweet Classifier](https://projectseven-x55lq2rp6qbpncfmld8v8g.streamlit.app/)
+
 ## Project Overview
 This project uses Natural Language Processing (NLP) and Machine Learning to classify tweets as disaster-related or non-disaster-related.
 
