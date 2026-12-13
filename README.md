@@ -76,3 +76,12 @@ A separate DistilBERT sentiment analysis model provides sentiment labels and con
 ## Project Status
 
 The machine learning pipeline, evaluation, model serialization, SQL Server integration, and Streamlit application have been completed. Online deployment is the next stage.
+## Application Screenshots
+
+### 1. Disaster-Related Tweet Prediction
+
+![Disaster Prediction](screenshots/disaster_prediction.png)
+
+### 2. Non-Disaster-Related Tweet Prediction
+
+![Non-Disaster Prediction](screenshots/non_disaster_prediction.png)
